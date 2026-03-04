@@ -1,0 +1,20 @@
+{
+  "name": "wb-tariffs-service",
+  "version": "1.0.0",
+  "description": "Service for fetching WB box tariffs and syncing to Google Sheets",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "migrate": "knex migrate:latest --knexfile knexfile.js",
+    "migrate:rollback": "knex migrate:rollback --knexfile knexfile.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.2",
+    "dotenv": "^16.4.5",
+    "googleapis": "^140.0.0",
+    "knex": "^3.1.0",
+    "node-cron": "^3.0.3",
+    "pg": "^8.12.0",
+    "winston": "^3.13.0"
+  }
+}
